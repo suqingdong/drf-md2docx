@@ -1,0 +1,8 @@
+{
+    "prog": "drf_md2docx",
+    "desc": "DRF API for Converting Markdown to Docx",
+    "url": "https://github.com/suqingdong/drf_md2docx",
+    "author": "suqingdong",
+    "author_email": "suqingdong1114@gmail.com",
+    "version": "1.0.0"
+}

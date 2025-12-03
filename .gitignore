@@ -1,0 +1,8 @@
+.vscode
+__pycache__
+
+*.sh
+
+db.sqlite3
+
+data
